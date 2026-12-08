@@ -8,7 +8,7 @@ Exploring global COVID-19 deaths, infections and vaccinations, with a focus on *
 >
 > This project began as Alex the Analyst's guided SQL portfolio project. I then **fixed two calculation errors** in the original queries, added data-quality handling, and **extended it with 5 new analyses** focused on South Africa, Africa and age demographics.
 
-![South Africa waves](images/south_africa_waves.jpg)
+![South Africa waves](images/south_africa_waves.svg)
 
 ## 🧰 Skills shown
 
