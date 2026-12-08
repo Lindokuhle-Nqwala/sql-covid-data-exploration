@@ -1,0 +1,3 @@
+# Show this repo as SQL on GitHub (the Python file is only a helper runner)
+*.sql linguist-detectable=true
+*.py linguist-detectable=false
